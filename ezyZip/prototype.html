@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seedlingpreneur Program - RiseNext</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --primary: #2e7d32;
+            --primary-light: #4caf50;
+            --primary-dark: #1b5e20;
+            --secondary: #ff9800;
+            --text: #333333;
+            --text-light: #666666;
+            --background: #f8f9fa;
+            --white: #ffffff;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            --radius: 8px;
+        }
+
+        body {
+            background-color: var(--background);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        h1, h2, h3, h4 {
+            margin-bottom: 1rem;
+            color: var(--primary-dark);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+        }
+
+        h2 {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            border-radius: var(--radius);
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            text-align: center;
+        }
+
+        .btn:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+
+        .btn-secondary {
+            background-color: var(--secondary);
+        }
+
+        .btn-secondary:hover {
+            background-color: #e68900;
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .card {
+            background: var(--white);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 24px;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Header Styles */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo i {
+            color: var(--primary);
+        }
+
+        .logo h1 {
+            font-size: 1.8rem;
+            margin: 0;
+        }
+
+        .logo span {
+            color: var(--secondary);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover, .nav-links a.active {
+            color: var(--primary);
+        }
+
+        .hamburger {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1597848212624-e6d4bd7e1d92?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 120px 0;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: white;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+        }
+
+        /* Program Overview */
+        .overview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .overview-card {
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .overview-icon {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        /* Training Modules */
+        .modules-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .module-card {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .module-number {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: var(--primary);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        .module-card h3 {
+            margin-top: 10px;
+        }
+
+        .module-card ul {
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        .module-card li {
+            margin-bottom: 8px;
+        }
+
+        /* Application Form */
+        .application-section {
+            background-color: var(--white);
+        }
+
+        .form-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: var(--radius);
+            font-size: 1rem;
+            transition: border 0.3s ease;
+        }
+
+        .form-control:focus {
+            border-color: var(--primary);
+            outline: none;
+        }
+
+        .form-row {
+            display: flex;
+            gap: 20px;
+        }
+
+        .form-row .form-group {
+            flex: 1;
+        }
+
+        textarea.form-control {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-dark);
+            color: white;
+            padding: 60px 0 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-logo h2 {
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .footer-links h3, .footer-social h3 {
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            transition: background 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            background: var(--primary-light);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hamburger {
+                display: block;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            .hero {
+                padding: 80px 0;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .form-row {
+                flex-direction: column;
+                gap: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <i class="fas fa-seedling fa-2x"></i>
+                    <h1>Rise<span>Next</span></h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                     <li><a href="about.html">About</a></li>
+                     <li><a href="challenges.html">Challenges</a></li>
+                     <li><a href="solutions.html">Solutions</a></li>
+                     <li><a href="gallery.html" class="active">Gallery</a></li>
+                     <li><a href="team.html">Team</a></li>
+                     <li><a href="E-LABchallenges.html">E-LAB Challenges</a></li>
+                     <li><a href="contact.html">Contact</a></li>
+                     <li><a href="gallery.html" class="active">Gallery</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Become a Seedlingpreneur</h1>
+            <p>Join our comprehensive training program to learn seedling production and build a profitable agribusiness. No experience required!</p>
+            <a href="#apply" class="btn btn-secondary">Apply Now</a>
+        </div>
+    </section>
+
+    <!-- Program Overview -->
+    <section>
+        <div class="container">
+            <h2>Program Overview</h2>
+            <p class="text-center" style="max-width: 800px; margin: 0 auto 40px;">Our 6-month intensive program transforms beginners into successful seedling entrepreneurs with hands-on training, mentorship, and business development support.</p>
+            
+            <div class="overview-grid">
+                <div class="card overview-card">
+                    <div class="overview-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Comprehensive Training</h3>
+                    <p>Learn everything from seed selection to nursery management with our expert-led practical sessions.</p>
+                </div>
+                
+                <div class="card overview-card">
+                    <div class="overview-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Startup Support</h3>
+                    <p>Receive a seedling startup kit, access to land, and connections to financing options.</p>
+                </div>
+                
+                <div class="card overview-card">
+                    <div class="overview-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Market Linkage</h3>
+                    <p>We connect you with buyers through our network of farmers, landscapers, and retailers.</p>
+                </div>
+                
+                <div class="card overview-card">
+                    <div class="overview-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Business Growth</h3>
+                    <p>Ongoing mentorship and advanced training to help scale your seedling business.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Training Modules -->
+    <section style="background-color: var(--white);">
+        <div class="container">
+            <h2>Training Curriculum</h2>
+            <p class="text-center" style="max-width: 800px; margin: 0 auto 40px;">Our program is divided into four comprehensive modules designed to give you both the technical skills and business knowledge needed for success.</p>
+            
+            <div class="modules-container">
+                <div class="card module-card">
+                    <div class="module-number">1</div>
+                    <h3>Foundation Skills</h3>
+                    <ul>
+                        <li>Plant biology and seed science</li>
+                        <li>Soil preparation and media mixing</li>
+                        <li>Germination techniques</li>
+                        <li>Water and nutrient management</li>
+                        <li>Pest and disease control</li>
+                    </ul>
+                    <div style="color: var(--primary); font-weight: 500;">
+                        <i class="fas fa-clock"></i> 6 weeks
+                    </div>
+                </div>
+                
+                <div class="card module-card">
+                    <div class="module-number">2</div>
+                    <h3>Production Techniques</h3>
+                    <ul>
+                        <li>Nursery setup and management</li>
+                        <li>Seed sowing and transplanting</li>
+                        <li>Quality control standards</li>
+                        <li>Seasonal production planning</li>
+                        <li>Record keeping and inventory</li>
+                    </ul>
+                    <div style="color: var(--primary); font-weight: 500;">
+                        <i class="fas fa-clock"></i> 8 weeks
+                    </div>
+                </div>
+                
+                <div class="card module-card">
+                    <div class="module-number">3</div>
+                    <h3>Technology & Innovation</h3>
+                    <ul>
+                        <li>Low-cost greenhouse construction</li>
+                        <li>Simple irrigation systems</li>
+                        <li>Digital tools for farmers</li>
+                        <li>Alternative growing methods</li>
+                        <li>Sustainable practices</li>
+                    </ul>
+                    <div style="color: var(--primary); font-weight: 500;">
+                        <i class="fas fa-clock"></i> 4 weeks
+                    </div>
+                </div>
+                
+                <div class="card module-card">
+                    <div class="module-number">4</div>
+                    <h3>Business & Marketing</h3>
+                    <ul>
+                        <li>Business plan development</li>
+                        <li>Costing and pricing strategies</li>
+                        <li>Customer acquisition</li>
+                        <li>Branding and packaging</li>
+                        <li>Financial management</li>
+                    </ul>
+                    <div style="color: var(--primary); font-weight: 500;">
+                        <i class="fas fa-clock"></i> 6 weeks
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Form -->
+    <section id="apply" class="application-section">
+        <div class="container">
+            <h2>Apply for the Program</h2>
+            <p class="text-center" style="max-width: 800px; margin: 0 auto 40px;">Fill out the application form below to join our next cohort of Seedlingpreneurs. Limited spots available!</p>
+            
+            <div class="form-container">
+                <form id="applicationForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name</label>
+                            <input type="text" id="firstName" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" id="lastName" class="form-control" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" class="form-control" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="age">Age</label>
+                            <input type="number" id="age" class="form-control" min="18" max="35" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="location">Location</label>
+                            <input type="text" id="location" class="form-control" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="education">Education Level</label>
+                        <select id="education" class="form-control" required>
+                            <option value="">Select your education level</option>
+                            <option value="primary">Primary School</option>
+                            <option value="secondary">Secondary School</option>
+                            <option value="diploma">Diploma/Certificate</option>
+                            <option value="degree">University Degree</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="experience">Do you have any farming experience?</label>
+                        <select id="experience" class="form-control" required>
+                            <option value="">Select an option</option>
+                            <option value="none">No experience</option>
+                            <option value="little">Little experience</option>
+                            <option value="moderate">Moderate experience</option>
+                            <option value="extensive">Extensive experience</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="space">Do you have space for seedling production? (backyard, balcony, etc.)</label>
+                        <select id="space" class="form-control" required>
+                            <option value="">Select an option</option>
+                            <option value="yes">Yes, I have adequate space</option>
+                            <option value="limited">Yes, but limited space</option>
+                            <option value="no">No, I need access to space</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="motivation">Why do you want to join the Seedlingpreneur program? (max 300 words)</label>
+                        <textarea id="motivation" class="form-control" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="goals">What are your business goals for the next 2 years? (max 300 words)</label>
+                        <textarea id="goals" class="form-control" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <button type="submit" class="btn" style="width: 100%;">Submit Application</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>RiseNext</h2>
+                    <p>Empowering youth through agricultural innovation</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="challenges.html">Challenges</a></li>
+                        <li><a href="solutions.html">Solutions</a></li>
+                        <li><a href="gallery.html" class="active">Gallery</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="gallery.html" class="active">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+    <h3>follow Us</h3>
+    <div class="social-icons">
+        <a href="https://instagram.com/rising_next" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://youtube.com/@RisingNext" target="_blank"><i class="fab fa-youtube"></i></a>
+        
+        </div>
+    </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 RiseNext Think Tank. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Form submission handling
+        document.getElementById('applicationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Basic form validation
+            const firstName = document.getElementById('firstName').value;
+            const email = document.getElementById('email').value;
+            
+            if (firstName && email) {
+                // In a real application, you would send this data to a server
+                alert('Thank you for your application, ' + firstName + '! We will contact you at ' + email + ' within 3 business days.');
+                document.getElementById('applicationForm').reset();
+            } else {
+                alert('Please fill in all required fields.');
+            }
+        });
+        
+        // Mobile menu toggle (basic functionality)
+        document.querySelector('.hamburger').addEventListener('click', function() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+        });
+    </script>
+</body>
+</html>

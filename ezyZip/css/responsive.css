@@ -1,0 +1,362 @@
+/* Responsive Design for RiseNext Website */
+
+/* Tablets and Small Laptops */
+@media (max-width: 1024px) {
+    .container {
+        padding: 0 30px;
+    }
+
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+
+    .links-grid,
+    .team-grid,
+    .values-grid,
+    .collaboration-grid,
+    .impact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-content,
+    .yean-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .process-steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 1rem 0;
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 70px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 70px);
+        background: var(--white);
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        padding-top: 50px;
+        transition: var(--transition);
+        gap: 2rem;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .nav-links.active {
+        left: 0;
+    }
+
+    .hamburger {
+        display: block;
+        z-index: 1001;
+    }
+
+    .hero {
+        margin-top: 70px;
+        height: 80vh;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1.1rem;
+    }
+
+    .page-header {
+        padding: 120px 0 60px;
+    }
+
+    .page-header h1 {
+        font-size: 2.5rem;
+    }
+
+    .section-title h2 {
+        font-size: 2rem;
+    }
+
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .mission-vision {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .impact-highlights {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile Phones */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 20px;
+    }
+
+    .logo h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    .btn {
+        padding: 10px 25px;
+        font-size: 0.85rem;
+    }
+
+    .page-header h1 {
+        font-size: 2rem;
+    }
+
+    .page-header p {
+        font-size: 1rem;
+    }
+
+    .links-grid,
+    .team-grid,
+    .values-grid,
+    .collaboration-grid,
+    .impact-grid,
+    .process-steps,
+    .faq-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .link-card,
+    .team-member,
+    .value-card,
+    .collab-card,
+    .impact-card {
+        padding: 25px 20px;
+    }
+
+    .stats-section {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .cta-buttons .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* About Page Mobile Styles */
+    .about-text h2 {
+        font-size: 1.8rem;
+    }
+
+    .mission-vision {
+        gap: 20px;
+    }
+
+    .mv-card {
+        padding: 20px;
+    }
+
+    .approach-list li {
+        font-size: 0.9rem;
+    }
+
+    /* YEAN Page Mobile Styles */
+    .yean-facts {
+        padding: 20px;
+    }
+
+    .fact-item {
+        flex-direction: column;
+        text-align: center;
+        gap: 5px;
+    }
+
+    .partnership-list li {
+        font-size: 0.9rem;
+        margin-bottom: 10px;
+    }
+
+    /* Initiatives Page Mobile Styles */
+    .initiative-card {
+        padding: 25px 20px;
+    }
+
+    .process-step {
+        padding: 25px 20px;
+    }
+
+    .step-number {
+        width: 50px;
+        height: 50px;
+        font-size: 1.2rem;
+    }
+
+    /* Contact Page Mobile Styles */
+    .contact-details {
+        gap: 20px;
+    }
+
+    .contact-item {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .contact-item i {
+        font-size: 1.5rem;
+    }
+
+    .map-placeholder {
+        padding: 40px 20px;
+    }
+
+    .faq-item {
+        padding: 20px;
+    }
+
+    /* Team Page Mobile Styles */
+    .member-image {
+        height: 250px;
+    }
+
+    .member-info {
+        padding: 20px 15px;
+    }
+
+    .member-social {
+        bottom: 15px;
+    }
+
+    .member-social a {
+        width: 35px;
+        height: 35px;
+    }
+}
+
+/* Small Mobile Phones */
+@media (max-width: 320px) {
+    .hero-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .page-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .section-title h2 {
+        font-size: 1.6rem;
+    }
+
+    .link-card i,
+    .value-card i,
+    .collab-card i {
+        font-size: 2.5rem;
+    }
+
+    .impact-icon i {
+        font-size: 2rem;
+    }
+}
+
+/* Landscape Mobile Optimization */
+@media (max-height: 500px) and (orientation: landscape) {
+    .hero {
+        height: 100vh;
+        min-height: 500px;
+    }
+
+    .hero-content {
+        padding: 40px 0;
+    }
+
+    .nav-links {
+        padding-top: 30px;
+        gap: 1.5rem;
+    }
+}
+
+/* High Resolution Displays */
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1320px;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .navbar,
+    .hero-video,
+    .social-icons,
+    .hamburger,
+    footer {
+        display: none;
+    }
+
+    .hero {
+        background: #f9f9f9 !important;
+        color: #000 !important;
+        height: auto;
+        margin-top: 0;
+    }
+
+    .page-header {
+        background: #f9f9f9 !important;
+        color: #000 !important;
+        margin-top: 0;
+    }
+
+    body {
+        font-size: 12pt;
+        line-height: 1.4;
+    }
+
+    .container {
+        max-width: 100%;
+        padding: 0 20px;
+    }
+
+    a {
+        color: #000 !important;
+        text-decoration: underline;
+    }
+
+    .btn {
+        background: #fff !important;
+        color: #000 !important;
+        border: 1px solid #000;
+    }
+}

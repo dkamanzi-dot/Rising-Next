@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RiseNext - Gallery</title>
+    <meta name="description" content="Gallery of RiseNext and partner think tanks showcasing videos and photos of youth agricultural initiatives.">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* GALLERY STYLES */
+        body { font-family: 'Poppins', sans-serif; background-color: #f9f9f9; color: #333; margin:0; padding:0;}
+        .hero { padding: 80px 20px; text-align: center; background: #eaf4f4; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 10px; color: #2c7a7b; }
+        .hero p { font-size: 1.2rem; color: #555; }
+        .gallery-section { padding: 60px 20px; }
+        .section-title { text-align: center; margin-bottom: 50px; }
+        .section-title h2 { font-size: 2rem; color: #2c7a7b; margin-bottom: 10px; }
+        .section-title p { font-size: 1rem; color: #555; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .gallery-item { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .gallery-item:hover { transform: translateY(-10px); box-shadow: 0 10px 30px rgba(0,0,0,0.15); }
+        .gallery-item img, .gallery-item video { width: 100%; height: 250px; object-fit: cover; display: block; }
+        .gallery-item h3 { margin: 15px; font-size: 1.2rem; color: #2c7a7b; }
+        .gallery-item p { margin: 0 15px 15px 15px; font-size: 0.9rem; color: #666; }
+        footer { background: #2c7a7b; color: #fff; padding: 40px 20px; }
+        footer a { color: #fff; text-decoration: none; }
+        footer a:hover { text-decoration: underline; }
+        @media (max-width: 768px) { .hero h1 { font-size: 2rem; } .hero p { font-size: 1rem; } }
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="container">
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-seedling fa-2x"></i>
+                <h1>Rise<span>Next</span></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="challenges.html">Challenges</a></li>
+                <li><a href="solutions.html">Solutions</a></li>
+                <li><a href="team.html">Our Team</a></li>
+                <li><a href="E-LABchallenges.html" class="active">E-LAB Challenges</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="prototype.html">Prototype</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <h1>Gallery of Think Tanks & Initiatives</h1>
+            <p>Experience the innovation, workshops, and youth projects through photos and videos curated for inspiration.</p>
+        </div>
+    </div>
+</section>
+
+<!-- VIDEO GALLERY -->
+<section class="gallery-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>Videos</h2>
+            <p>Capturing moments of teamwork, workshops, and partner visits.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <video controls>
+                    <source src="images/thinktank1.mp4" type="video/mp4">
+                    Your browser does not support video.
+                </video>
+                <h3>Team Introduction</h3>
+                <p>Meet our dedicated RiseNext team working on youth agricultural projects.</p>
+            </div>
+            <div class="gallery-item">
+                <video controls>
+                    <source src="images/thinktank3.mp4" type="video/mp4">
+                    Your browser does not support video.
+                </video>
+                <h3>Partner Visit</h3>
+                <p>Visiting a partner organization to learn and collaborate in agriculture.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PHOTO GALLERY -->
+<section class="gallery-section" style="background:#f0f4f4;">
+    <div class="container">
+        <div class="section-title">
+            <h2>Photos</h2>
+            <p>Moments of teamwork, community help, and agricultural workshops.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="images/gallery1.PNG" alt="Our Team">
+                <h3>Our Team</h3>
+                <p>RiseNext team working together to drive youth initiatives.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/gallery2.jpg" alt="Helping Someone">
+                <h3>Helping the Community</h3>
+                <p>Supporting local communities in agricultural activities.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/gallery4.webp" alt="Seedlings Workshop">
+                <h3>Seedlings Workshop</h3>
+                <p>Training on how to make and care for seedlings for sustainable farming.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h2>RiseNext</h2>
+                <p>Empowering youth through agricultural innovation</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="challenges.html">Challenges</a></li>
+                    <li><a href="solutions.html">Solutions</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="prototype.html" class="active">prototype</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+    <h3>follow Us</h3>
+    <div class="social-icons">
+        <a href="https://instagram.com/rising_next" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://youtube.com/@RisingNext" target="_blank"><i class="fab fa-youtube"></i></a>
+        </div>
+    </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 RiseNext Think Tank. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

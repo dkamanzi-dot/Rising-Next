@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Team - RiseNext</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* INLINE STYLES FOR TEAM PAGE */
+        .page-header {
+            background: #eaf4f4;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .page-header h1 { font-size: 2.5rem; color: #2c7a7b; margin-bottom: 10px; }
+        .page-header p { font-size: 1.2rem; color: #555; }
+        .team-section { padding: 60px 20px; background: #f9f9f9; }
+        .section-title { text-align: center; margin-bottom: 50px; }
+        .section-title h2 { font-size: 2rem; color: #2c7a7b; margin-bottom: 10px; }
+        .section-title p { color: #555; }
+        .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+        .team-member { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.1); transition: transform 0.3s ease; }
+        .team-member:hover { transform: translateY(-10px); }
+        .member-image { position: relative; }
+        .member-image img { width: 100%; height: 300px; object-fit: cover; display: block; }
+        .member-social { position: absolute; bottom: 10px; left: 10px; display: flex; gap: 10px; }
+        .member-social a { color: #fff; font-size: 1rem; background: rgba(0,0,0,0.5); padding: 5px 8px; border-radius: 5px; transition: 0.3s; }
+        .member-social a:hover { background: #2c7a7b; }
+        .member-info { padding: 20px; text-align: center; }
+        .member-info h3 { margin: 10px 0 5px; color: #2c7a7b; }
+        .member-info .role { font-size: 0.9rem; color: #777; display: block; margin-bottom: 10px; }
+        .member-info p { font-size: 0.9rem; color: #555; }
+        /* Footer overrides */
+        .footer-social .social-icons a {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+        @media (max-width: 768px) { .page-header h1 { font-size: 2rem; } }
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="container">
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-seedling fa-2x"></i>
+                <h1>Rise<span>Next</span></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="challenges.html">Challenges</a></li>
+                <li><a href="solutions.html">Solutions</a></li>
+                <li><a href="team.html">Our Team</a></li>
+                <li><a href="E-LABchallenges.html" class="active">E-LAB Challenges</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="prototype.html">Prototype</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<!-- PAGE HEADER -->
+<section class="page-header">
+    <div class="container">
+        <h1>Our Team</h1>
+        <p>Meet the dedicated members of RiseNext Think Tank</p>
+    </div>
+</section>
+
+<!-- TEAM SECTION -->
+<section class="team-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>Meet Our Team</h2>
+            <p>The passionate individuals driving youth empowerment through agriculture</p>
+        </div>
+
+        <div class="team-grid">
+            <!-- Team Member 1 -->
+            <div class="team-member">
+                <div class="member-image">
+                    <img src="images/james.PNG" alt="James - Team Lead">
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="member-info">
+                    <h3>James</h3>
+                    <span class="role">Team Lead</span>
+                    <p>Leading strategic direction and project coordination for RiseNext gallery.</p>
+                </div>
+            </div>
+
+            <!-- Team Member 2 -->
+            <div class="team-member">
+                <div class="member-image">
+                    <img src="images/alda.jpg" alt="Alda - Research Coordinator">
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="member-info">
+                    <h3>Alda</h3>
+                    <span class="role">Research Coordinator</span>
+                    <p>Overseeing research activities and data analysis for agricultural innovation.</p>
+                </div>
+            </div>
+
+            <!-- Team Member 3 -->
+            <div class="team-member">
+                <div class="member-image">
+                    <img src="images/tasnim.jpg" alt="Tasnim - Community Outreach">
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="member-info">
+                    <h3>Tasnim</h3>
+                    <span class="role">Community Outreach</span>
+                    <p>Building partnerships and engaging with youth communities across Rwanda.</p>
+                </div>
+            </div>
+
+            <!-- Team Member 4 -->
+            <div class="team-member">
+                <div class="member-image">
+                    <img src="images/cyusa.jpg" alt="Cyusa - Technical Advisor">
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="member-info">
+                    <h3>Cyusa</h3>
+                    <span class="role">Technical Advisor</span>
+                    <p>Providing agricultural expertise and technical guidance for projects.</p>
+                </div>
+            </div>
+
+            <!-- Team Member 5 -->
+            <div class="team-member">
+                <div class="member-image">
+                    <img src="images/arsene.jpg" alt="Arsene - Project Manager">
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="member-info">
+                    <h3>Arsene</h3>
+                    <span class="role">Project Manager</span>
+                    <p>Managing project timelines, resources, and implementation strategies.</p>
+                </div>
+            </div>
+
+            <!-- Team Member 6 -->
+            <div class="team-member">
+                <div class="member-image">
+                    <img src="images/danny.jpg" alt="Danny - Communications Lead">
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="member-info">
+                    <h3>Danny</h3>
+                    <span class="role">Communications Lead</span>
+                    <p>Handling media relations, content creation, and stakeholder communications.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h2>RiseNext</h2>
+                <p>Empowering youth through agricultural innovation</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="challenges.html">Challenges</a></li>
+                    <li><a href="solutions.html">Solutions</a></li>
+                    <li><a href="team.html">Our Team</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="prototype.html">Prototype</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+    <h3>Follow Us</h3>
+    <div class="social-icons">
+        <a href="https://instagram.com/rising_next" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://youtube.com/@RisingNext" target="_blank"><i class="fab fa-youtube"></i></a>
+    </div>
+</div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 RiseNext Think Tank. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
